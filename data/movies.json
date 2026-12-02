@@ -3048,6 +3048,33 @@
   "link": "https://lv.kinogo.ec/16701--plohoj-santa.html"
  },
  {
+  "code": "563",
+  "title": "Плохой Санта 2",
+  "rating": "5.9",
+  "poster": "posters/563.jpg",
+  "description": "Продолжение новогодних приключений проходимца Вилли, который в канун Рождества, как всегда, переодевается в Санта-Клауса. Ограбить очередной супермаркет в этом наряде не представляет никаких проблем. Но в Рождество случаются всякие чудеса. Каким оно будет…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2016",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/135196?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Марк Уотерс",
+  "actors": [
+   "Билли Боб Торнтон",
+   "Кэти Бейтс",
+   "Тони Кокс",
+   "Кристина Хендрикс",
+   "Бретт Келли"
+  ],
+  "kinopoisk_id": 577229,
+  "link": "https://lv.kinogo.ec/13236--plohoj-santa-2.html"
+ },
+ {
   "code": "457",
   "title": "По соображениям совести",
   "rating": "8.3",
@@ -3462,6 +3489,33 @@
   ],
   "kinopoisk_id": 1289617,
   "link": "https://kinogo.ec/38620-rozhdennyj-chempionom.html"
+ },
+ {
+  "code": "564",
+  "title": "Рождественские хроники",
+  "rating": "7.1",
+  "poster": "posters/564.jpg",
+  "description": "В канун Рождества брат с сестрой - Кейт и Тедди Пирс - собираются заснять на видео появление Санты. Дерзкий замысел выливается в необыкновенное приключение, о котором дети не могли даже мечтать. Вместе с преданными эльфами и волшебными летающими оленями…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2018",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/156346?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Клэй Кэйтис",
+  "actors": [
+   "Курт Рассел",
+   "Джуда Льюис",
+   "Дэрби Кэмп",
+   "Оливер Хадсон",
+   "Кимберли Уильямс-Пэйсли"
+  ],
+  "kinopoisk_id": 772380,
+  "link": "https://lv.kinogo.ec/15744--rozhdestvenskie-hroniki.html"
  },
  {
   "code": "532",
@@ -4770,5 +4824,32 @@
   ],
   "kinopoisk_id": 394619,
   "link": "https://kinogo.ec/20564--jeddi-orel.html"
+ },
+ {
+  "code": "565",
+  "title": "Эльф",
+  "rating": "6.3",
+  "poster": "posters/565.jpg",
+  "description": "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2003",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/438?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Джон Фавро",
+  "actors": [
+   "Уилл Феррелл",
+   "Джеймс Каан",
+   "Боб Ньюхарт",
+   "Зои Дешанель",
+   "Дэниэл Тэй"
+  ],
+  "kinopoisk_id": 7222,
+  "link": "https://kinogo.ec/26721--jelf.html"
  }
 ]
