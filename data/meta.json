@@ -1,17 +1,17 @@
 {
- "code_of_day": "426",
- "code_of_day_date": "2026-12-03",
- "updated_at": "2026-12-03",
+ "code_of_day": "462",
+ "code_of_day_date": "2026-12-04",
+ "updated_at": "2026-12-04",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 6,
-   "total": 112
+   "unlocks": 7,
+   "total": 113
   },
   {
    "rank": 2,
-   "unlocks": 5,
-   "total": 40
+   "unlocks": 6,
+   "total": 41
   },
   {
    "rank": 3,
@@ -30,70 +30,70 @@
   },
   {
    "rank": 6,
-   "unlocks": 1,
-   "total": 6
-  },
-  {
-   "rank": 7,
    "unlocks": 0,
    "total": 19
   },
   {
-   "rank": 8,
+   "rank": 7,
    "unlocks": 0,
    "total": 14
   },
   {
-   "rank": 9,
+   "rank": 8,
    "unlocks": 0,
    "total": 12
   },
   {
-   "rank": 10,
+   "rank": 9,
    "unlocks": 0,
    "total": 10
+  },
+  {
+   "rank": 10,
+   "unlocks": 0,
+   "total": 8
   }
  ],
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🐕🚉⏳💔",
-   "code": "462",
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
    "options": [
-    "Старый Генри",
-    "Хатико: Самый верный друг",
-    "Бандит",
-    "Освобождение"
+    "Крушение",
+    "Опасная игра Слоун",
+    "Зеленая миля",
+    "Охотники за головами"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Снова в деле",
     "Побег из Шоушенка",
-    "Призрачная красота",
-    "Ключ к Рождеству"
+    "Зеленая книга",
+    "Костюм",
+    "Король говорит!"
    ]
   },
   {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
+   "emoji": "🐕🚉⏳💔",
+   "code": "462",
    "options": [
-    "Артур, ты король",
-    "Зеленая миля",
-    "Ночная смена",
-    "Храброе сердце"
+    "Иностранец",
+    "Остров проклятых",
+    "Первый день моей жизни",
+    "Хатико: Самый верный друг"
    ]
   },
   {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Догмен",
-    "Богемская рапсодия",
     "Начало",
-    "Пассажиры"
+    "Хищник: Пустоши",
+    "Борьба со льдом",
+    "Меняющие реальность"
    ]
   }
  ],
@@ -181,76 +181,76 @@
  ],
  "premieres": [
   {
-   "title": "Дневник Бриджит Джонс",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/621.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 621
+   "title": "Сумерки. Сага. Рассвет: Часть 1",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/432424.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 432424
   },
   {
-   "title": "Щелкунчик и Крысиный король",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/324206.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 324206
+   "title": "Ёлки 13",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11474234.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 11474234
   },
   {
-   "title": "Ведьмин лес",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/628328.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 628328
+   "title": "Кай и Герда: Путешествие к Снежной королеве",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7044512.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 7044512
   },
   {
-   "title": "Гнев улья",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5367673.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 5367673
+   "title": "Чернила",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 11823383
   },
   {
-   "title": "Очень сказочные дела",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12082237.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 12082237
+   "title": "Ноябрь 63",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 1313392
   },
   {
-   "title": "Вершина",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9403071.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 9403071
+   "title": "Песни джиннов",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8073694.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 8073694
   },
   {
-   "title": "Сказочные выходные",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5203758.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 5203758
+   "title": "Падший",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883334.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 8883334
   },
   {
-   "title": "Дива",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8168841.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 8168841
+   "title": "Созданный в Бездне: Тайна пробуждения",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14392051.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 14392051
   },
   {
-   "title": "Мазерати",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13482500.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 13482500
+   "title": "Родная кровь",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13360516.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 13360516
   },
   {
-   "title": "Исчезновение",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11930134.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 11930134
+   "title": "Взрослые под присмотром",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13803967.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 13803967
   },
   {
-   "title": "Женщина в черном. Восставшая",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7790099.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 7790099
+   "title": "Театр в кино: Золушка",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15210422.jpg",
+   "ru_date": "2026-12-16",
+   "film_id": 15210422
   },
   {
-   "title": "Тайная комната и чудо света",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15017038.jpg",
-   "ru_date": "2026-12-03",
-   "film_id": 15017038
+   "title": "Зима в Простоквашино",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10919588.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 10919588
   }
  ]
 }
