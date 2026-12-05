@@ -12,8 +12,8 @@
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=319" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=optional" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=332" />
 </head>
 <body>
   <div id="err-banner" class="hidden"></div>
@@ -119,10 +119,13 @@
             <button class="ap-swatch" data-a="purple" title="Фиолет" style="--sw:#9b59d0"></button>
             <button class="ap-swatch" data-a="neon" title="Циан" style="--sw:#00e5ff"></button>
             <button class="ap-swatch" data-a="gold" title="Золото" style="--sw:#ffb300"></button>
+            <button class="ap-swatch" data-a="frost" title="Мороз" style="--sw:#6ec6ff"></button>
           </span>
         </div>
         <button class="more-item" id="more-mute">🔔 Звук и вибрация</button>
         <button class="more-item hidden" id="more-snow">❄️ Праздничный декор</button>
+        <button class="more-item" id="more-lite"></button>
+        <button class="more-item" id="more-fs"></button>
         <button class="more-item" id="more-info">ℹ️ О боте</button>
       </div>
     </nav>
@@ -457,10 +460,10 @@
       <button class="modal-close" id="btn-cl-close">✕</button>
       <h2>🎉 Что нового</h2>
       <div class="cl-list">
-        <div class="cl-item"><span>🎮</span><p><b>Капитан в пути</b> — в «Достижениях» Капитан Кино идёт по дороге и подбирает ваши открытые коды. Тапни — прыгнет!</p></div>
-        <div class="cl-item"><span>🧭</span><p><b>Спроси Капитана</b> — напиши настроение, и бот подберёт три фильма</p></div>
-        <div class="cl-item"><span>🔑</span><p><b>Новые коды</b> — свежие фильмы собраны на отдельной полке</p></div>
-        <div class="cl-item"><span>📚</span><p><b>Прогресс подборок</b> — видно, сколько фильмов уже разгадано из подборки</p></div>
+        <div class="cl-item"><span>🎄</span><p><b>Новогодний квиз</b> — угадывай праздничные фильмы по описанию, году и режиссёру. Брось вызов другу!</p></div>
+        <div class="cl-item"><span>📤</span><p><b>Мой Киногод</b> — карточка с твоими итогами для истории: коды, жанры, рекорды</p></div>
+        <div class="cl-item"><span>🎮</span><p><b>Больше игр</b> — «Игра дня», дуэли, сезон и достижения: открой «Играть»</p></div>
+        <div class="cl-item"><span>⚡</span><p><b>Плавнее</b> — меньше подергиваний при прокрутке афиши</p></div>
             </div>
       <button class="btn-primary" id="btn-cl-ok">Круто, погнали! 🚀</button>
     </div>
@@ -717,7 +720,7 @@
   })();
   </script>
 
-  <script src="script.js?v=319"></script>
+  <script src="script.js?v=332"></script>
 </body>
 </html>
 
