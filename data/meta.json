@@ -1,99 +1,99 @@
 {
- "code_of_day": "503",
- "code_of_day_date": "2026-12-08",
- "updated_at": "2026-12-08",
+ "code_of_day": "421",
+ "code_of_day_date": "2026-12-09",
+ "updated_at": "2026-12-09",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 6,
-   "total": 116
+   "total": 117
   },
   {
    "rank": 2,
-   "unlocks": 4,
+   "unlocks": 3,
    "total": 43
   },
   {
    "rank": 3,
-   "unlocks": 2,
-   "total": 7
-  },
-  {
-   "rank": 4,
    "unlocks": 1,
    "total": 141
   },
   {
-   "rank": 5,
+   "rank": 4,
    "unlocks": 1,
    "total": 7
   },
   {
-   "rank": 6,
+   "rank": 5,
    "unlocks": 0,
    "total": 19
   },
   {
-   "rank": 7,
+   "rank": 6,
    "unlocks": 0,
    "total": 17
   },
   {
-   "rank": 8,
+   "rank": 7,
    "unlocks": 0,
    "total": 14
   },
   {
-   "rank": 9,
+   "rank": 8,
    "unlocks": 0,
    "total": 12
   },
   {
-   "rank": 10,
+   "rank": 9,
    "unlocks": 0,
    "total": 10
+  },
+  {
+   "rank": 10,
+   "unlocks": 0,
+   "total": 8
   }
  ],
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
-   "options": [
-    "Зеленая миля",
-    "Не говори никому",
-    "Обливион",
-    "Между нами горы"
-   ]
-  },
-  {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Большой Куш",
-    "Джон Кью",
-    "Не говори никому",
-    "Начало"
-   ]
-  },
-  {
-   "emoji": "🐕🚉⏳💔",
-   "code": "462",
-   "options": [
-    "Хатико: Самый верный друг",
-    "Ограбление по-итальянски",
-    "Остров проклятых",
-    "Проклятый путь"
+    "Начало",
+    "Константин: Повелитель тьмы",
+    "Тэмпл Грандин",
+    "Крепкий орешек 3"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Четыре Рождества",
-    "Криминальное чтиво",
-    "Широко шагая",
-    "Побег из Шоушенка"
+    "Копы в юбках",
+    "Побег из Шоушенка",
+    "Хищник: Пустоши",
+    "Последние рыцари"
+   ]
+  },
+  {
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
+   "options": [
+    "Зодиак",
+    "Страсти Христовы",
+    "Последние рыцари",
+    "Зеленая миля"
+   ]
+  },
+  {
+   "emoji": "🐕🚉⏳💔",
+   "code": "462",
+   "options": [
+    "Давление",
+    "Предчувствие",
+    "Санта Клаус 3",
+    "Хатико: Самый верный друг"
    ]
   }
  ],
@@ -211,16 +211,16 @@
    "film_id": 1313392
   },
   {
-   "title": "Песни джиннов",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8073694.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 8073694
-  },
-  {
    "title": "Падший",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883334.jpg",
    "ru_date": "2026-12-10",
    "film_id": 8883334
+  },
+  {
+   "title": "Песни джиннов",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8073694.jpg",
+   "ru_date": "2026-12-10",
+   "film_id": 8073694
   },
   {
    "title": "Созданный в Бездне: Тайна пробуждения",
