@@ -1,16 +1,16 @@
 {
- "code_of_day": "531",
- "code_of_day_date": "2026-12-10",
- "updated_at": "2026-12-10",
+ "code_of_day": "440",
+ "code_of_day_date": "2026-12-11",
+ "updated_at": "2026-12-11",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 6,
-   "total": 118
+   "total": 119
   },
   {
    "rank": 2,
-   "unlocks": 3,
+   "unlocks": 2,
    "total": 43
   },
   {
@@ -57,32 +57,22 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Девушка и море",
-    "Последний самурай",
-    "Зеленая миля",
-    "Побег из Шоушенка"
-   ]
-  },
-  {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Легенда Багера Ванса",
-    "Пока не сыграл в ящик",
     "Начало",
-    "Дело храбрых"
+    "Суррогаты",
+    "Два ствола",
+    "Грань будущего"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Война миров Z",
-    "Девушка и море",
-    "Помнить",
+    "Три дня на побег",
+    "История рыцаря",
+    "Эдди «Орёл»",
     "Хатико: Самый верный друг"
    ]
   },
@@ -90,10 +80,20 @@
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Последний самурай",
     "Зеленая миля",
-    "Троя",
-    "Борьба со льдом"
+    "Того",
+    "Гран Торино",
+    "Энола Холмс 2"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Джанго освобожденный",
+    "Зеленая миля",
+    "Побег из Шоушенка",
+    "Вторая жизнь Уве"
    ]
   }
  ],
@@ -181,66 +181,6 @@
  ],
  "premieres": [
   {
-   "title": "Сумерки. Сага. Рассвет: Часть 1",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/432424.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 432424
-  },
-  {
-   "title": "Ёлки 13",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11474234.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 11474234
-  },
-  {
-   "title": "Кай и Герда: Путешествие к Снежной королеве",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7044512.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 7044512
-  },
-  {
-   "title": "Чернила",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 11823383
-  },
-  {
-   "title": "Падший",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883334.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 8883334
-  },
-  {
-   "title": "Ноябрь 63",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 1313392
-  },
-  {
-   "title": "Песни джиннов",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8073694.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 8073694
-  },
-  {
-   "title": "Созданный в Бездне: Тайна пробуждения",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14392051.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 14392051
-  },
-  {
-   "title": "Родная кровь",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13360516.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 13360516
-  },
-  {
-   "title": "Взрослые под присмотром",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13803967.jpg",
-   "ru_date": "2026-12-10",
-   "film_id": 13803967
-  },
-  {
    "title": "Театр в кино: Золушка",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15210422.jpg",
    "ru_date": "2026-12-16",
@@ -251,6 +191,66 @@
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10919588.jpg",
    "ru_date": "2026-12-17",
    "film_id": 10919588
+  },
+  {
+   "title": "Мангуст",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9147477.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 9147477
+  },
+  {
+   "title": "Три богатыря и гуси-лебеди",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11901050.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 11901050
+  },
+  {
+   "title": "Три кота. Дальние страны",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11474246.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 11474246
+  },
+  {
+   "title": "Времена любви",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 9097144
+  },
+  {
+   "title": "5 сантиметров в секунду",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8230870.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 8230870
+  },
+  {
+   "title": "Бочка",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 11226275
+  },
+  {
+   "title": "Как пережить брак",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12067104.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 12067104
+  },
+  {
+   "title": "ДримКвил. Корпорация грез",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 7464246
+  },
+  {
+   "title": "На ход ноги",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12717520.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 12717520
+  },
+  {
+   "title": "Астрал. Ритуал Сантет",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11592064.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 11592064
   }
  ]
 }

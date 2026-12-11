@@ -1340,6 +1340,33 @@
   "link": "https://kinogo.ec/55040--za-pivom-2022.html"
  },
  {
+  "code": "601",
+  "title": "Загадочная история Бенджамина Баттона",
+  "rating": "8.1",
+  "poster": "posters/601.jpg",
+  "description": "Фильм о мужчине, который родился в возрасте 80 лет, а затем… начал молодеть. Этот человек, как и каждый из нас, не мог остановить время. Его путь в ХХI век, берущий свое начало в Новом Орлеане в 1918 году в самом конце Первой Мировой войны, будет столь…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2008",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/9276?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Дэвид Финчер",
+  "actors": [
+   "Брэд Питт",
+   "Кейт Бланшетт",
+   "Джулия Ормонд",
+   "Тараджи П. Хенсон",
+   "Джейсон Флеминг"
+  ],
+  "kinopoisk_id": 81555,
+  "link": "https://kinogo.ec/19886--zagadochnaja-istorija-bendzhamina-battona.html"
+ },
+ {
   "code": "426",
   "title": "Звук свободы",
   "rating": "8.1",
@@ -5688,5 +5715,32 @@
   ],
   "kinopoisk_id": 7222,
   "link": "https://kinogo.ec/26721--jelf.html"
+ },
+ {
+  "code": "600",
+  "title": "Энола Холмс 2",
+  "rating": "6.8",
+  "poster": "posters/600.jpg",
+  "description": "Энола Холмс берется за первое дело в качестве профессионального детектива. Но, чтобы разгадать тайну пропавшей девочки, ей понадобится помощь друзей и брата Шерлока.",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2022",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/184910?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Гарри Брэдбир",
+  "actors": [
+   "Милли Бобби Браун",
+   "Генри Кавилл",
+   "Дэвид Тьюлис",
+   "Луи Патридж",
+   "Сьюзан Вокома"
+  ],
+  "kinopoisk_id": 4450194,
+  "link": "https://kinogo.ec/55239--jenola-holms-2.html"
  }
 ]
