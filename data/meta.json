@@ -1,12 +1,12 @@
 {
- "code_of_day": "456",
- "code_of_day_date": "2026-12-15",
- "updated_at": "2026-12-15",
+ "code_of_day": "469",
+ "code_of_day_date": "2026-12-16",
+ "updated_at": "2026-12-16",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 7,
-   "total": 123
+   "total": 124
   },
   {
    "rank": 2,
@@ -60,40 +60,40 @@
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Плохой Санта 2",
-    "Пассажиры",
-    "Легенда Багера Ванса",
+    "Тетрис",
+    "Самый пьяный округ в мире",
+    "Ип Ман 4",
     "Начало"
-   ]
-  },
-  {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
-   "options": [
-    "Легенда Багера Ванса",
-    "Грань будущего",
-    "Зеленая миля",
-    "О чем говорят незнакомцы"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Рождественские хроники",
-    "Игра",
-    "Эдди «Орёл»",
-    "Хатико: Самый верный друг"
+    "Реальная любовь",
+    "Хатико: Самый верный друг",
+    "Джокер",
+    "Чудо на 34-й улице"
+   ]
+  },
+  {
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
+   "options": [
+    "Зеленая миля",
+    "Меняющие реальность",
+    "Бюро магических услуг",
+    "Звук свободы"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Копы в юбках",
-    "Средневековье",
+    "Притворись моей невестой",
     "Побег из Шоушенка",
-    "Превосходство Борна"
+    "Рожденный чемпионом",
+    "Тэмпл Грандин"
    ]
   }
  ],
@@ -193,16 +193,16 @@
    "film_id": 10919588
   },
   {
-   "title": "Мангуст",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9147477.jpg",
-   "ru_date": "2026-12-17",
-   "film_id": 9147477
-  },
-  {
    "title": "Три богатыря и гуси-лебеди",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11901050.jpg",
    "ru_date": "2026-12-17",
    "film_id": 11901050
+  },
+  {
+   "title": "Мангуст",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9147477.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 9147477
   },
   {
    "title": "Три кота. Дальние страны",
@@ -235,16 +235,16 @@
    "film_id": 12067104
   },
   {
-   "title": "ДримКвил. Корпорация грез",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
-   "ru_date": "2026-12-17",
-   "film_id": 7464246
-  },
-  {
    "title": "На ход ноги",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12717520.jpg",
    "ru_date": "2026-12-17",
    "film_id": 12717520
+  },
+  {
+   "title": "ДримКвил. Корпорация грез",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
+   "ru_date": "2026-12-17",
+   "film_id": 7464246
   },
   {
    "title": "Астрал. Ритуал Сантет",
