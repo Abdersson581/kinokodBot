@@ -1,11 +1,11 @@
 {
- "code_of_day": "469",
- "code_of_day_date": "2026-12-16",
- "updated_at": "2026-12-16",
+ "code_of_day": "451",
+ "code_of_day_date": "2026-12-17",
+ "updated_at": "2026-12-17",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 7,
+   "unlocks": 6,
    "total": 124
   },
   {
@@ -57,43 +57,43 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Злобные маленькие письма",
-    "Пингвины мистера Поппера",
-    "Побег из Шоушенка",
-    "Ночная сова"
-   ]
-  },
-  {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
+    "Идеальные дни",
     "Поймай меня, если сможешь",
-    "Обливион",
     "Хатико: Самый верный друг",
-    "Математик в стране чудес"
-   ]
-  },
-  {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
-   "options": [
-    "Зеленая миля",
-    "Бандит",
-    "Лекарь: Ученик Авиценны",
-    "На грани"
+    "Неизвестный"
    ]
   },
   {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Рейс навылет",
-    "Нокдаун",
     "Начало",
-    "Куда приводят мечты"
+    "Столкновение с бездной",
+    "Джокер",
+    "История рыцаря"
+   ]
+  },
+  {
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
+   "options": [
+    "Побег из Шоушенка",
+    "Зеленая миля",
+    "Чудеса с небес",
+    "Под прикрытием"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Четыре Рождества",
+    "Интерстеллар",
+    "Побег из Шоушенка",
+    "Хитмен. Последнее дело"
    ]
   }
  ],
@@ -181,12 +181,6 @@
  ],
  "premieres": [
   {
-   "title": "Театр в кино: Золушка",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15210422.jpg",
-   "ru_date": "2026-12-16",
-   "film_id": 15210422
-  },
-  {
    "title": "Зима в Простоквашино",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10919588.jpg",
    "ru_date": "2026-12-17",
@@ -251,6 +245,12 @@
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11592064.jpg",
    "ru_date": "2026-12-17",
    "film_id": 11592064
+  },
+  {
+   "title": "Баста. Начало игры",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11642360.jpg",
+   "ru_date": "2026-12-24",
+   "film_id": 11642360
   }
  ]
 }
