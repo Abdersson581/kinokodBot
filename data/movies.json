@@ -3374,6 +3374,33 @@
   "link": "https://kinogo.ec/18050--moj-paren-killer.html"
  },
  {
+  "code": "645",
+  "title": "Мой шпион",
+  "rating": "7.0",
+  "poster": "posters/645.jpg",
+  "description": "Суровый агент ЦРУ, выполняя сверхсекретное задание, случайно попадает на камеру 9-летней девчонки. Софи готова сохранить все в строжайшей тайне, если Джей-Джей научит её быть настоящей шпионкой.",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2020",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/159072?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Питер Сигал",
+  "actors": [
+   "Дэйв Батиста",
+   "Хлоя Коулмэн",
+   "Париса Фитц-Хенли",
+   "Кристен Шаал",
+   "Грег Брайк"
+  ],
+  "kinopoisk_id": 1179073,
+  "link": "https://kinogo.ec/37144--moj-shpion.html"
+ },
+ {
   "code": "409",
   "title": "На грани",
   "rating": "7.1",
@@ -4913,6 +4940,33 @@
   ],
   "kinopoisk_id": 548,
   "link": "https://kinogo.ec/24651-prokljatyj-put.html"
+ },
+ {
+  "code": "646",
+  "title": "Проповедник с пулеметом",
+  "rating": "6.9",
+  "poster": "posters/646.jpg",
+  "description": "Трудно поверить, что человек способен полностью измениться, но такие случаи действительно бывают: бывшие преступники пересматривают свою жизнь и становятся законопослушными людьми. Подобные истории часто ложатся в основу кино. Фильм «Проповедник с…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2011",
+  "added_at": "",
+  "trailer": "",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Марк Форстер",
+  "actors": [
+   "Джерард Батлер",
+   "Мишель Монахэн",
+   "Кэти Бейкер",
+   "Майкл Шеннон",
+   "Райанн Кампос"
+  ],
+  "kinopoisk_id": 497015,
+  "link": "https://kinogo.ec/23683--propovednik-s-pulemetom.html"
  },
  {
   "code": "538",
@@ -6849,5 +6903,32 @@
   ],
   "kinopoisk_id": 4450194,
   "link": "https://kinogo.ec/55239--jenola-holms-2.html"
+ },
+ {
+  "code": "644",
+  "title": "Я, робот",
+  "rating": "7.8",
+  "poster": "posters/644.jpg",
+  "description": "2035 год. Роботы стали привычной частью быта. Однако ряд консервативно настроенных людей, среди которых полицейский Дел Спунер, не доверяют новым помощникам и видят в них угрозу. Однажды Спунер выезжает на место гибели давнего знакомого, профессора…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2004",
+  "added_at": "",
+  "trailer": "https://widgets.kinopoisk.ru/discovery/trailer/6236?onlyPlayer=1&autoplay=1&cover=1",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Алекс Пройас",
+  "actors": [
+   "Уилл Смит",
+   "Бриджет Мойнэхэн",
+   "Алан Тьюдик",
+   "Джеймс Кромуэлл",
+   "Брюс Гринвуд"
+  ],
+  "kinopoisk_id": 4886,
+  "link": "https://kinogo.ec/12306--ja-robot.html"
  }
 ]
