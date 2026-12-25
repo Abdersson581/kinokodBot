@@ -1,12 +1,12 @@
 {
- "code_of_day": "432",
- "code_of_day_date": "2026-12-24",
- "updated_at": "2026-12-24",
+ "code_of_day": "476",
+ "code_of_day_date": "2026-12-25",
+ "updated_at": "2026-12-25",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 6,
-   "total": 130
+   "total": 131
   },
   {
    "rank": 2,
@@ -20,38 +20,38 @@
   },
   {
    "rank": 4,
-   "unlocks": 1,
-   "total": 8
-  },
-  {
-   "rank": 5,
    "unlocks": 0,
    "total": 141
   },
   {
-   "rank": 6,
+   "rank": 5,
    "unlocks": 0,
    "total": 44
   },
   {
-   "rank": 7,
+   "rank": 6,
    "unlocks": 0,
    "total": 19
   },
   {
-   "rank": 8,
+   "rank": 7,
    "unlocks": 0,
    "total": 14
   },
   {
-   "rank": 9,
+   "rank": 8,
    "unlocks": 0,
    "total": 12
   },
   {
-   "rank": 10,
+   "rank": 9,
    "unlocks": 0,
    "total": 10
+  },
+  {
+   "rank": 10,
+   "unlocks": 0,
+   "total": 8
   }
  ],
  "leaderboard_kind": "week",
@@ -60,40 +60,40 @@
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "16 кварталов",
-    "Учитель на замену",
     "Начало",
-    "Реальная любовь"
+    "Миллион миль от Земли",
+    "Коп с чёрным поясом",
+    "Троя"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Тень Караваджо",
-    "Близнецы",
     "Хатико: Самый верный друг",
-    "Скрытые фигуры"
-   ]
-  },
-  {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
-   "options": [
-    "РЭД",
-    "Пингвины мистера Поппера",
-    "Шпионский мост",
-    "Зеленая миля"
+    "На грани",
+    "Зодиак",
+    "Планета Ка-Пэкс"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Смертельное оружие 2",
+    "Схватка",
     "Побег из Шоушенка",
-    "Омерзительная восьмерка",
-    "Зеленая книга"
+    "Интерстеллар",
+    "Поймай меня, если сможешь"
+   ]
+  },
+  {
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
+   "options": [
+    "Грань будущего",
+    "Зеленая миля",
+    "Куда приводят мечты",
+    "Пока не сыграл в ящик"
    ]
   }
  ],
@@ -181,76 +181,76 @@
  ],
  "premieres": [
   {
-   "title": "Баста. Начало игры",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11642360.jpg",
-   "ru_date": "2026-12-24",
-   "film_id": 11642360
-  },
-  {
-   "title": "Дебют",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7661386.jpg",
-   "ru_date": "2026-12-24",
-   "film_id": 7661386
-  },
-  {
-   "title": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15694306.jpg",
-   "ru_date": "2026-12-26",
-   "film_id": 15694306
-  },
-  {
-   "title": "Анжелика, маркиза ангелов",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/77355.jpg",
-   "ru_date": "2026-12-31",
-   "film_id": 77355
-  },
-  {
-   "title": "Заклятье. Повелитель душ",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11816351.jpg",
-   "ru_date": "2026-12-31",
-   "film_id": 11816351
-  },
-  {
-   "title": "Дом-клетка. Спуск к дьяволу",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13299622.jpg",
-   "ru_date": "2026-12-31",
-   "film_id": 13299622
-  },
-  {
-   "title": "Волшебник Изумрудного города. Великий и Ужасный",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5900225.jpg",
-   "ru_date": "2027-01-01",
-   "film_id": 5900225
-  },
-  {
-   "title": "Чебурашка 3",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9282370.jpg",
-   "ru_date": "2027-01-01",
-   "film_id": 9282370
-  },
-  {
-   "title": "Хоттабыч",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6638232.jpg",
-   "ru_date": "2027-01-01",
-   "film_id": 6638232
-  },
-  {
-   "title": "Умка",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8247037.jpg",
-   "ru_date": "2027-01-01",
-   "film_id": 8247037
-  },
-  {
    "title": "Новая эра",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8656303.jpg",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hcp2JkJcJg6MNlvjZBdvQeixGh1.jpg",
    "ru_date": "2027-01-01",
-   "film_id": 8656303
+   "film_id": 1408207
   },
   {
-   "title": "Пункт назначения. Семейное проклятие",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8184798.jpg",
+   "title": "Das Neinhorn",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/ovNB5oQTjJVGsheQk4SuO9QL0Tm.jpg",
    "ru_date": "2027-01-01",
-   "film_id": 8184798
+   "film_id": 1619903
+  },
+  {
+   "title": "गोलमाल ५",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+   "ru_date": "2027-01-08",
+   "film_id": 1214368
+  },
+  {
+   "title": "Дети крови и костей",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/obVz4AejYAYe4PWvZG3zIL51Wxw.jpg",
+   "ru_date": "2027-01-13",
+   "film_id": 621304
+  },
+  {
+   "title": "Мстители: Доктор Дум",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/pXAr1gial12KO6qDnq2ZInTIh0X.jpg",
+   "ru_date": "2027-01-14",
+   "film_id": 1003596
+  },
+  {
+   "title": "River",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+   "ru_date": "2027-01-14",
+   "film_id": 1520592
+  },
+  {
+   "title": "Нажива",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 701244
+  },
+  {
+   "title": "Hold On, Pain Ends",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1805774
+  },
+  {
+   "title": "Alone on the Torre",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1804909
+  },
+  {
+   "title": "機動戦士ガンダムSEED FREEDOM ZERO",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/oaVT7ZdNgZnBmq1Hncb072qJ5dD.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1695893
+  },
+  {
+   "title": "Пчеловод 2",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/2TtxT03cd6Hxq8JnOhRbW7nWm34.jpg",
+   "ru_date": "2027-01-21",
+   "film_id": 1440769
+  },
+  {
+   "title": "Винни-Пух: Кровь и мёд 3",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+   "ru_date": "2027-01-21",
+   "film_id": 1268053
   }
  ]
 }
