@@ -1,12 +1,12 @@
 {
- "code_of_day": "476",
- "code_of_day_date": "2026-12-25",
- "updated_at": "2026-12-25",
+ "code_of_day": "605",
+ "code_of_day_date": "2026-12-26",
+ "updated_at": "2026-12-26",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 6,
-   "total": 131
+   "total": 132
   },
   {
    "rank": 2,
@@ -57,43 +57,43 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🌀🍰⏰🧠",
-   "code": "467",
-   "options": [
-    "Предчувствие",
-    "Водный мир",
-    "Начало",
-    "Спасти рядового Райана"
-   ]
-  },
-  {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Побег из Шоушенка",
-    "Подарок на Рождество",
-    "Гран Торино",
-    "Жизнь за год"
-   ]
-  },
-  {
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Того",
-    "Хозяин морей: На краю Земли",
+    "Ограбление по-итальянски",
+    "Миллион миль от Земли",
     "Зеленая миля",
-    "Тень Караваджо"
+    "Проклятый путь"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Игра",
-    "Хатико: Самый верный друг",
+    "Храброе сердце",
+    "Дело храбрых",
+    "Остров проклятых",
+    "Хатико: Самый верный друг"
+   ]
+  },
+  {
+   "emoji": "🌀🍰⏰🧠",
+   "code": "467",
+   "options": [
+    "Одарённая",
     "Зеленая книга",
-    "Последний самурай"
+    "Слова",
+    "Начало"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Послезавтра",
+    "Кровь за кровь",
+    "Меган Ливи",
+    "Побег из Шоушенка"
    ]
   }
  ],
@@ -199,6 +199,12 @@
    "film_id": 1214368
   },
   {
+   "title": "కాకా",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
+   "ru_date": "2027-01-12",
+   "film_id": 1533741
+  },
+  {
    "title": "Дети крови и костей",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/obVz4AejYAYe4PWvZG3zIL51Wxw.jpg",
    "ru_date": "2027-01-13",
@@ -233,12 +239,6 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
    "ru_date": "2027-01-15",
    "film_id": 1804909
-  },
-  {
-   "title": "機動戦士ガンダムSEED FREEDOM ZERO",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/oaVT7ZdNgZnBmq1Hncb072qJ5dD.jpg",
-   "ru_date": "2027-01-15",
-   "film_id": 1695893
   },
   {
    "title": "Пчеловод 2",
