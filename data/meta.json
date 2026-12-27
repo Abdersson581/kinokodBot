@@ -1,22 +1,22 @@
 {
- "code_of_day": "605",
- "code_of_day_date": "2026-12-26",
- "updated_at": "2026-12-26",
+ "code_of_day": "495",
+ "code_of_day_date": "2026-12-27",
+ "updated_at": "2026-12-27",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 7,
+   "unlocks": 6,
    "total": 133
   },
   {
    "rank": 2,
-   "unlocks": 1,
-   "total": 18
+   "unlocks": 3,
+   "total": 4
   },
   {
    "rank": 3,
    "unlocks": 1,
-   "total": 8
+   "total": 18
   },
   {
    "rank": 4,
@@ -60,40 +60,40 @@
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Дом у озера",
-    "Сладкий ноябрь",
-    "Зеленая миля",
-    "Ручная кладь"
+    "Сердце Зверя",
+    "На гребне волны",
+    "Снова в деле",
+    "Зеленая миля"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Любовь сквозь время",
-    "Злобные маленькие письма",
-    "Побег из Шоушенка",
-    "Скрытые фигуры"
-   ]
-  },
-  {
-   "emoji": "🐕🚉⏳💔",
-   "code": "462",
-   "options": [
-    "Ручная кладь",
+    "Лекарь: Ученик Авиценны",
     "Хатико: Самый верный друг",
-    "Элвис",
-    "Война миров Z"
+    "Меняющие реальность",
+    "Побег из Шоушенка"
    ]
   },
   {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
+    "Мой шпион",
     "Начало",
-    "Ип Ман 4",
-    "Всевидящее око",
-    "Бандит"
+    "Легенда Багера Ванса",
+    "Как выйти замуж за 3 дня"
+   ]
+  },
+  {
+   "emoji": "🐕🚉⏳💔",
+   "code": "462",
+   "options": [
+    "Обливион",
+    "Эльф",
+    "Хатико: Самый верный друг",
+    "Между нами горы"
    ]
   }
  ],
@@ -199,22 +199,10 @@
    "film_id": 1214368
   },
   {
-   "title": "కాకా",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
-   "ru_date": "2027-01-12",
-   "film_id": 1533741
-  },
-  {
    "title": "Дети крови и костей",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/obVz4AejYAYe4PWvZG3zIL51Wxw.jpg",
    "ru_date": "2027-01-13",
    "film_id": 621304
-  },
-  {
-   "title": "Мстители: Доктор Дум",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/pXAr1gial12KO6qDnq2ZInTIh0X.jpg",
-   "ru_date": "2027-01-14",
-   "film_id": 1003596
   },
   {
    "title": "River",
@@ -229,16 +217,28 @@
    "film_id": 701244
   },
   {
-   "title": "Hold On, Pain Ends",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+   "title": "FING!",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
    "ru_date": "2027-01-15",
-   "film_id": 1805774
+   "film_id": 1450980
   },
   {
    "title": "Alone on the Torre",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
    "ru_date": "2027-01-15",
    "film_id": 1804909
+  },
+  {
+   "title": "Hold On, Pain Ends",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1805774
+  },
+  {
+   "title": "What Remains",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/5PjeZ3TawgA6dvqFyutyUlDy1Te.jpg",
+   "ru_date": "2027-01-16",
+   "film_id": 1874718
   },
   {
    "title": "Пчеловод 2",
