@@ -1,12 +1,12 @@
 {
- "code_of_day": "495",
- "code_of_day_date": "2026-12-27",
- "updated_at": "2026-12-27",
+ "code_of_day": "471",
+ "code_of_day_date": "2026-12-28",
+ "updated_at": "2026-12-28",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 6,
-   "total": 133
+   "unlocks": 7,
+   "total": 134
   },
   {
    "rank": 2,
@@ -15,23 +15,23 @@
   },
   {
    "rank": 3,
-   "unlocks": 1,
-   "total": 18
-  },
-  {
-   "rank": 4,
    "unlocks": 0,
    "total": 141
   },
   {
-   "rank": 5,
+   "rank": 4,
    "unlocks": 0,
    "total": 44
   },
   {
-   "rank": 6,
+   "rank": 5,
    "unlocks": 0,
    "total": 19
+  },
+  {
+   "rank": 6,
+   "unlocks": 0,
+   "total": 18
   },
   {
    "rank": 7,
@@ -57,43 +57,43 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🐁⚡🧑‍🦱💚",
-   "code": "406",
-   "options": [
-    "Пока не сыграл в ящик",
-    "Зеленая миля",
-    "Меняющие реальность",
-    "Рождественские хроники"
-   ]
-  },
-  {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Опасная игра Слоун",
-    "Миллионер из трущоб",
     "Начало",
-    "Догмен"
-   ]
-  },
-  {
-   "emoji": "🐕🚉⏳💔",
-   "code": "462",
-   "options": [
-    "Пароль «Рыба-меч»",
-    "Энола Холмс 2",
-    "Время",
-    "Хатико: Самый верный друг"
+    "Банк Дэйва",
+    "Крепкий орешек 3",
+    "Кунг-фу жеребец"
    ]
   },
   {
    "emoji": "🪨🔨🌧️🎵",
    "code": "461",
    "options": [
-    "Сотовый",
-    "Между нами горы",
-    "Меч короля",
-    "Побег из Шоушенка"
+    "Истина и измена",
+    "Поймай меня, если сможешь",
+    "Побег из Шоушенка",
+    "На гребне волны"
+   ]
+  },
+  {
+   "emoji": "🐁⚡🧑‍🦱💚",
+   "code": "406",
+   "options": [
+    "Поезд на Юму",
+    "Зеленая миля",
+    "Кровь за кровь",
+    "Звук свободы"
+   ]
+  },
+  {
+   "emoji": "🐕🚉⏳💔",
+   "code": "462",
+   "options": [
+    "По соображениям совести",
+    "Хатико: Самый верный друг",
+    "Король говорит!",
+    "На грани"
    ]
   }
  ],
@@ -181,12 +181,6 @@
  ],
  "premieres": [
   {
-   "title": "Новая эра",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hcp2JkJcJg6MNlvjZBdvQeixGh1.jpg",
-   "ru_date": "2027-01-01",
-   "film_id": 1408207
-  },
-  {
    "title": "Das Neinhorn",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/ovNB5oQTjJVGsheQk4SuO9QL0Tm.jpg",
    "ru_date": "2027-01-01",
@@ -205,22 +199,10 @@
    "film_id": 621304
   },
   {
-   "title": "River",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-   "ru_date": "2027-01-14",
-   "film_id": 1520592
-  },
-  {
    "title": "Нажива",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
    "ru_date": "2027-01-15",
    "film_id": 701244
-  },
-  {
-   "title": "FING!",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
-   "ru_date": "2027-01-15",
-   "film_id": 1450980
   },
   {
    "title": "Alone on the Torre",
@@ -229,10 +211,10 @@
    "film_id": 1804909
   },
   {
-   "title": "Hold On, Pain Ends",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+   "title": "FING!",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
    "ru_date": "2027-01-15",
-   "film_id": 1805774
+   "film_id": 1450980
   },
   {
    "title": "What Remains",
@@ -251,6 +233,24 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
    "ru_date": "2027-01-21",
    "film_id": 1268053
+  },
+  {
+   "title": "Harga Teman",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vSF5sroGdvzdcy7ene9R8TTLC9X.jpg",
+   "ru_date": "2027-01-21",
+   "film_id": 1675781
+  },
+  {
+   "title": "Наша вина: Лондон",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/mdsonnMhNaRZexAPYFltXQA4z4v.jpg",
+   "ru_date": "2027-01-22",
+   "film_id": 1477319
+  },
+  {
+   "title": "Imposters",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+   "ru_date": "2027-01-22",
+   "film_id": 1439881
   }
  ]
 }
