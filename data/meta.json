@@ -1,11 +1,11 @@
 {
- "code_of_day": "471",
- "code_of_day_date": "2026-12-28",
- "updated_at": "2026-12-28",
+ "code_of_day": "515",
+ "code_of_day_date": "2026-12-29",
+ "updated_at": "2026-12-29",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 7,
+   "unlocks": 6,
    "total": 134
   },
   {
@@ -57,43 +57,43 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Константин: Повелитель тьмы",
-    "Побег из Шоушенка",
-    "Игра",
-    "Джокер"
-   ]
-  },
-  {
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Ущелье",
+    "Между нами горы",
     "Зеленая миля",
-    "Грязные деньги",
-    "Эдди «Орёл»"
-   ]
-  },
-  {
-   "emoji": "🌀🍰⏰🧠",
-   "code": "467",
-   "options": [
-    "Джентльмены",
-    "Начало",
-    "Кровь за кровь",
-    "Притворись моей невестой"
+    "Волк с Уолл-стрит",
+    "Красавчик со стажем"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Враг государства",
     "Хатико: Самый верный друг",
+    "Рождественские хроники",
     "Жмот",
-    "Рейс навылет"
+    "Антропоид"
+   ]
+  },
+  {
+   "emoji": "🌀🍰⏰🧠",
+   "code": "467",
+   "options": [
+    "Самый пьяный округ в мире",
+    "Смертельное оружие 2",
+    "Начало",
+    "Притворись моей невестой"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Рейс навылет",
+    "Побег из Шоушенка",
+    "Гангстер, коп и дьявол",
+    "Одарённая"
    ]
   }
  ],
@@ -205,16 +205,22 @@
    "film_id": 701244
   },
   {
+   "title": "FING!",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1450980
+  },
+  {
    "title": "Alone on the Torre",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
    "ru_date": "2027-01-15",
    "film_id": 1804909
   },
   {
-   "title": "FING!",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+   "title": "Hold On, Pain Ends",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
    "ru_date": "2027-01-15",
-   "film_id": 1450980
+   "film_id": 1805774
   },
   {
    "title": "What Remains",
@@ -245,12 +251,6 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/mdsonnMhNaRZexAPYFltXQA4z4v.jpg",
    "ru_date": "2027-01-22",
    "film_id": 1477319
-  },
-  {
-   "title": "Imposters",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
-   "ru_date": "2027-01-22",
-   "film_id": 1439881
   }
  ]
 }

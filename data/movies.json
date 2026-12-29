@@ -688,6 +688,33 @@
   "link": "https://kinogo.ec/14244--vodnyj-mir.html"
  },
  {
+  "code": "655",
+  "title": "Воздушный маршал",
+  "rating": "6.8",
+  "poster": "posters/655.jpg",
+  "description": "Межконтинентальный авиарейс. Билл Маркс — воздушный маршал, отвечающий за безопасность пассажиров, — получает анонимные сообщения с угрозами: неизвестный обещает убивать по одному человеку каждые двадцать минут, если на указанный счёт не будет переведено…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2014",
+  "added_at": "",
+  "trailer": "https://www.youtube.com/watch?v=XSF6GPNXr9Y",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Жауме Колет-Серра",
+  "actors": [
+   "Лиам Нисон",
+   "Джулианна Мур",
+   "Скут МакНэйри",
+   "Мишель Докери",
+   "Нейт Паркер"
+  ],
+  "kinopoisk_id": 225574,
+  "link": "https://kinogo.ec/30031--vozdushnyj-marshal.html"
+ },
+ {
   "code": "476",
   "title": "Война миров Z",
   "rating": "7.0",
@@ -6517,6 +6544,33 @@
   ],
   "kinopoisk_id": 424153,
   "link": "https://kinogo.ec/15535--tjempl-grandin.html"
+ },
+ {
+  "code": "656",
+  "title": "Убийца",
+  "rating": "7.4",
+  "poster": "posters/656.jpg",
+  "description": "Безлюдные пустоши, по которым проходит граница между Мексикой и США, — это территория без правил, поле битвы между мексиканскими наркокартелями и американскими спецслужбами. Агент ФБР Кейт Мэйсер, которая работает в приграничных районах, старается…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2015",
+  "added_at": "",
+  "trailer": "https://www.youtube.com/watch?v=rKytorMTq8g",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Дени Вильнёв",
+  "actors": [
+   "Эмили Блант",
+   "Бенисио дель Торо",
+   "Джош Бролин",
+   "Victor Garber",
+   "Джон Бернтал"
+  ],
+  "kinopoisk_id": 273481,
+  "link": "https://kinogo.ec/28367--ubijca.html"
  },
  {
   "code": "465",
