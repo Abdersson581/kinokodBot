@@ -1,12 +1,12 @@
 {
- "code_of_day": "515",
- "code_of_day_date": "2026-12-29",
- "updated_at": "2026-12-29",
+ "code_of_day": "463",
+ "code_of_day_date": "2026-12-30",
+ "updated_at": "2026-12-30",
  "leaderboard": [
   {
    "rank": 1,
    "unlocks": 6,
-   "total": 134
+   "total": 135
   },
   {
    "rank": 2,
@@ -15,8 +15,8 @@
   },
   {
    "rank": 3,
-   "unlocks": 1,
-   "total": 45
+   "unlocks": 2,
+   "total": 46
   },
   {
    "rank": 4,
@@ -60,40 +60,40 @@
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Математик в стране чудес",
-    "Хатико: Самый верный друг",
-    "Омерзительная восьмерка",
-    "Хитмен. Последнее дело"
+    "Злобные маленькие письма",
+    "Опасная игра Слоун",
+    "Ночная сова",
+    "Хатико: Самый верный друг"
    ]
   },
   {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Семь жизней",
-    "Остров проклятых",
+    "Пароль «Рыба-меч»",
+    "16 кварталов",
     "Начало",
-    "Счастливые девочки не умирают"
-   ]
-  },
-  {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Между небом и землей",
-    "Великий уравнитель",
-    "Побег из Шоушенка",
-    "Охота / Jagten"
+    "Джокер"
    ]
   },
   {
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Свет в океане",
-    "Жизнь за год",
-    "Расплата",
-    "Зеленая миля"
+    "Зеленая миля",
+    "Математик в стране чудес",
+    "Красавчик со стажем",
+    "Артур, ты король"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "До встречи с тобой",
+    "Побег из Шоушенка",
+    "Ночная сова",
+    "Между нами горы"
    ]
   }
  ],
@@ -193,6 +193,18 @@
    "film_id": 1214368
   },
   {
+   "title": "Billy Knight",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
+   "ru_date": "2027-01-08",
+   "film_id": 1029639
+  },
+  {
+   "title": "Gay Guy Straight Guy Situation",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/tm3CsFvR4oMqTL8GFpEENNlINs9.jpg",
+   "ru_date": "2027-01-09",
+   "film_id": 1890369
+  },
+  {
    "title": "Дети крови и костей",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/obVz4AejYAYe4PWvZG3zIL51Wxw.jpg",
    "ru_date": "2027-01-13",
@@ -200,7 +212,7 @@
   },
   {
    "title": "Нажива",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
    "ru_date": "2027-01-15",
    "film_id": 701244
   },
@@ -215,12 +227,6 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
    "ru_date": "2027-01-15",
    "film_id": 1804909
-  },
-  {
-   "title": "Hold On, Pain Ends",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
-   "ru_date": "2027-01-15",
-   "film_id": 1805774
   },
   {
    "title": "What Remains",
@@ -239,12 +245,6 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
    "ru_date": "2027-01-21",
    "film_id": 1268053
-  },
-  {
-   "title": "Harga Teman",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vSF5sroGdvzdcy7ene9R8TTLC9X.jpg",
-   "ru_date": "2027-01-21",
-   "film_id": 1675781
   },
   {
    "title": "Наша вина: Лондон",
