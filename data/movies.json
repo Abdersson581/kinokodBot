@@ -59,6 +59,33 @@
   "link": "https://kinogo.ec/21105-16-kvartalov-2006-k3.html"
  },
  {
+  "code": "659",
+  "title": "Ford против Ferrari",
+  "rating": "8.0",
+  "poster": "posters/659.jpg",
+  "description": "В начале 1960-х Генри Форд II принимает решение улучшить имидж компании и сменить курс на производство более модных автомобилей. После неудавшейся попытки купить практически банкрота Ferrari американцы решают бросить вызов итальянским конкурентам на трассе…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2019",
+  "added_at": "",
+  "trailer": "https://www.youtube.com/watch?v=rizDvSRGnHg",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Джеймс Мэнголд",
+  "actors": [
+   "Мэтт Деймон",
+   "Кристиан Бейл",
+   "Джон Бернтал",
+   "Катрина Балф",
+   "Джош Лукас"
+  ],
+  "kinopoisk_id": 359724,
+  "link": "https://kinogo.ec/35973--ford-protiv-ferrari.html"
+ },
+ {
   "code": "634",
   "title": "P.S. Я люблю тебя",
   "rating": "7.7",
@@ -1138,6 +1165,33 @@
   ],
   "kinopoisk_id": 464290,
   "link": "https://kinogo.ec/12201--dva-stvola.html"
+ },
+ {
+  "code": "658",
+  "title": "Двойная петля",
+  "rating": "7.0",
+  "poster": "posters/658.jpg",
+  "description": "Два пилота американских ВМС во время Корейской войны становятся близкими друзьями и братьями по оружию. Во время очередного задания одного из лётчиков подбивают аккурат над вражеской территорией. Командование не видит необходимости в спасательной операции,…",
+  "genres": [],
+  "duration": 0,
+  "countries": [],
+  "year": "2022",
+  "added_at": "",
+  "trailer": "https://www.youtube.com/watch?v=lL7Qff0ljWw",
+  "trailer_yt": "",
+  "trailer_file_id": "",
+  "trailer_thumb": "",
+  "frame_pic": "",
+  "director": "Дж. Д. Диллард",
+  "actors": [
+   "Джонатан Мейджорс",
+   "Глен Пауэлл",
+   "Christina Jackson",
+   "Томас Садоски",
+   "Daren Kagasoff"
+  ],
+  "kinopoisk_id": 653851,
+  "link": "https://kinogo.ec/55404--dvojnaja-petlja.html"
  },
  {
   "code": "423",
