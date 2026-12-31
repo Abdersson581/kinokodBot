@@ -1,22 +1,22 @@
 {
- "code_of_day": "463",
- "code_of_day_date": "2026-12-30",
- "updated_at": "2026-12-30",
+ "code_of_day": "415",
+ "code_of_day_date": "2026-12-31",
+ "updated_at": "2026-12-31",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 6,
+   "unlocks": 5,
    "total": 135
   },
   {
    "rank": 2,
    "unlocks": 3,
-   "total": 4
+   "total": 47
   },
   {
    "rank": 3,
-   "unlocks": 2,
-   "total": 46
+   "unlocks": 3,
+   "total": 4
   },
   {
    "rank": 4,
@@ -57,43 +57,43 @@
  "leaderboard_kind": "week",
  "emoji_riddles": [
   {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "На цепи",
-    "Побег из Шоушенка",
-    "Финч",
-    "Между небом и землей"
-   ]
-  },
-  {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Константин: Повелитель тьмы",
-    "Карты, деньги, два ствола",
-    "Последние рыцари",
-    "Начало"
+    "Неизвестный",
+    "Начало",
+    "Палмер",
+    "Грань будущего"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Гран Торино",
+    "Скрытые фигуры",
+    "Побег из Шоушенка",
+    "Догмен"
    ]
   },
   {
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Расплата",
     "Хатико: Самый верный друг",
-    "За пивом",
-    "Напоминание о нём"
+    "Дом у озера",
+    "Чудо на 34-й улице",
+    "Зеленая миля"
    ]
   },
   {
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Странная жизнь Тимоти Грина",
+    "Освобождение",
+    "Тетрис",
     "Зеленая миля",
-    "Меган Ливи",
-    "Терминал"
+    "Король говорит!"
    ]
   }
  ],
@@ -193,12 +193,6 @@
    "film_id": 1214368
   },
   {
-   "title": "Billy Knight",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
-   "ru_date": "2027-01-08",
-   "film_id": 1029639
-  },
-  {
    "title": "Gay Guy Straight Guy Situation",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/tm3CsFvR4oMqTL8GFpEENNlINs9.jpg",
    "ru_date": "2027-01-09",
@@ -251,6 +245,12 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/mdsonnMhNaRZexAPYFltXQA4z4v.jpg",
    "ru_date": "2027-01-22",
    "film_id": 1477319
+  },
+  {
+   "title": "Imposters",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+   "ru_date": "2027-01-22",
+   "film_id": 1439881
   }
  ]
 }
