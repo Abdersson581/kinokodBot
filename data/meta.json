@@ -1,11 +1,11 @@
 {
- "code_of_day": "437",
- "code_of_day_date": "2027-01-01",
- "updated_at": "2027-01-01",
+ "code_of_day": "472",
+ "code_of_day_date": "2027-01-02",
+ "updated_at": "2027-01-02",
  "leaderboard": [
   {
    "rank": 1,
-   "unlocks": 5,
+   "unlocks": 4,
    "total": 136
   },
   {
@@ -60,40 +60,40 @@
    "emoji": "🐕🚉⏳💔",
    "code": "462",
    "options": [
-    "Санта Клаус 3",
-    "Всевидящее око",
-    "Снова в деле",
-    "Хатико: Самый верный друг"
-   ]
-  },
-  {
-   "emoji": "🪨🔨🌧️🎵",
-   "code": "461",
-   "options": [
-    "Скрытые фигуры",
-    "Воздушный маршал",
-    "На грани",
-    "Побег из Шоушенка"
+    "Убийца",
+    "По соображениям совести",
+    "Хатико: Самый верный друг",
+    "Зодиак"
    ]
   },
   {
    "emoji": "🌀🍰⏰🧠",
    "code": "467",
    "options": [
-    "Список Шиндлера",
+    "Чудо на 34-й улице",
+    "Предчувствие",
     "Начало",
-    "Джанго освобожденный",
-    "Санта Клаус 2"
+    "Отчаянные аферистки"
    ]
   },
   {
    "emoji": "🐁⚡🧑‍🦱💚",
    "code": "406",
    "options": [
-    "Мечтать не вредно",
-    "Крепкий орешек 3",
     "Зеленая миля",
-    "Гангстер, коп и дьявол"
+    "Крушение",
+    "Непрощённая",
+    "Друзья по отпуску"
+   ]
+  },
+  {
+   "emoji": "🪨🔨🌧️🎵",
+   "code": "461",
+   "options": [
+    "Ручная кладь",
+    "Тэмпл Грандин",
+    "Побег из Шоушенка",
+    "Человек божий"
    ]
   }
  ],
@@ -187,16 +187,10 @@
    "film_id": 1214368
   },
   {
-   "title": "Billy Knight",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/aiva43A64GM59u2rUYc9HK02NP7.jpg",
-   "ru_date": "2027-01-08",
-   "film_id": 1029639
-  },
-  {
-   "title": "Gay Guy Straight Guy Situation",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
-   "ru_date": "2027-01-09",
-   "film_id": 1890369
+   "title": "కాకా",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
+   "ru_date": "2027-01-12",
+   "film_id": 1533741
   },
   {
    "title": "Дети крови и костей",
@@ -206,7 +200,7 @@
   },
   {
    "title": "Нажива",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/tWBkN6el0D7pwDUNyUKw5tVaqAK.jpg",
    "ru_date": "2027-01-15",
    "film_id": 701244
   },
@@ -215,6 +209,12 @@
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
    "ru_date": "2027-01-15",
    "film_id": 1450980
+  },
+  {
+   "title": "Alone on the Torre",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+   "ru_date": "2027-01-15",
+   "film_id": 1804909
   },
   {
    "title": "What Remains",
@@ -229,16 +229,16 @@
    "film_id": 1440769
   },
   {
-   "title": "Винни-Пух: Кровь и мёд 3",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-   "ru_date": "2027-01-21",
-   "film_id": 1268053
-  },
-  {
    "title": "アイカツスターズ！～星々のProgress～",
    "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/kqQjhsnY4oSCZ5RCw29rvabYeOy.jpg",
    "ru_date": "2027-01-22",
    "film_id": 1887142
+  },
+  {
+   "title": "Imposters",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+   "ru_date": "2027-01-22",
+   "film_id": 1439881
   },
   {
    "title": "Наша вина: Лондон",
@@ -247,10 +247,10 @@
    "film_id": 1477319
   },
   {
-   "title": "Imposters",
-   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
-   "ru_date": "2027-01-22",
-   "film_id": 1439881
+   "title": "Violence Violence",
+   "poster": "https://misty-rain-ffff.ata545ga.workers.dev/t/p/w500/jDGuM5nVGijxPuNtZRAYSaKJ6f7.jpg",
+   "ru_date": "2027-01-23",
+   "film_id": 1429769
   }
  ]
 }
